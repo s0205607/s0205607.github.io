@@ -1,0 +1,970 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Team Spirit — Киберспортивная организация</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap"
+    >
+    <link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"
+    >
+    <link rel="stylesheet" href="style.css">
+    <script
+        src="https://code.jquery.com/jquery-3.7.1.min.js"
+        defer
+    ></script>
+    <script
+        src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"
+        defer
+    ></script>
+    <script src="main.js" defer></script>
+</head>
+<body>
+
+    <header class="site-header" id="top">
+        <div class="hero-video-wrap">
+            <video
+                class="hero-video"
+                autoplay
+                loop
+                muted
+                playsinline
+            >
+                <source src="img/video.mp4" type="video/mp4">
+            </video>
+            <div class="hero-overlay"></div>
+        </div>
+
+        <nav class="main-nav" aria-label="Основная навигация">
+            <div class="container nav-inner">
+                <a href="#top" class="brand-logo">
+                    <span class="brand-mark">TS</span>
+                    <span class="brand-text">TEAM SPIRIT</span>
+                </a>
+
+                <button
+                    type="button"
+                    id="burger-btn"
+                    class="burger-btn"
+                    aria-label="Открыть меню"
+                    aria-expanded="false"
+                >
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+                <ul id="nav-menu" class="nav-menu">
+                    <li>
+                        <a href="#disciplines" class="nav-link active">
+                            Дисциплины
+                        </a>
+                    </li>
+                    <li class="has-dropdown">
+                        <a href="#rosters" class="nav-link dropdown-toggle">
+                            Составы
+                            <span class="caret" aria-hidden="true">&#9662;</span>
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#rosters">Dota 2</a></li>
+                            <li><a href="#rosters">Counter-Strike 2</a></li>
+                            <li><a href="#rosters">Mobile Legends</a></li>
+                            <li><a href="#rosters">Hearthstone</a></li>
+                            <li><a href="#academy">Spirit Academy</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#victories" class="nav-link">Победы</a></li>
+                    <li><a href="#academy" class="nav-link">Академия</a></li>
+                    <li class="has-dropdown">
+                        <a href="#infrastructure" class="nav-link dropdown-toggle">
+                            О клубе
+                            <span class="caret" aria-hidden="true">&#9662;</span>
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#infrastructure">Инфраструктура</a></li>
+                            <li><a href="#reviews">Цитаты</a></li>
+                            <li><a href="#partners">Партнёры</a></li>
+                            <li><a href="#faq">FAQ</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#partners" class="nav-link">Партнёры</a></li>
+                    <li><a href="#contact" class="nav-link">Контакты</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <div class="container hero-content">
+            <div class="hero-left">
+                <h1>Team Spirit — путь чемпионов</h1>
+                <p class="hero-subtitle">
+                    Международная киберспортивная организация, объединяющая
+                    чемпионов мира по Dota 2, Counter-Strike 2 и молодые таланты
+                    академии
+                </p>
+                <a href="#academy" class="btn-outline">Программы и отбор</a>
+            </div>
+
+            <div class="hero-stats">
+                <div class="stat-item stat-item-first">
+                    <div class="stat-num-row">
+                        <span class="stat-num">#1</span>
+                        <img
+                            src="img/cup.png"
+                            alt="Чемпионский кубок"
+                            class="stat-cup"
+                            width="52"
+                            height="52"
+                        >
+                    </div>
+                    <p>Двукратные чемпионы The International по Dota 2</p>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-num">2015</span>
+                    <p>год основания киберспортивного клуба</p>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-num">$35M+</span>
+                    <p>призовых заработано составами организации</p>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-num">4</span>
+                    <p>ключевые киберспортивные дисциплины</p>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-num">50+</span>
+                    <p>международных трофеев и LAN-финалов</p>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-num">10M+</span>
+                    <p>болельщиков и зрителей по всему миру</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="disciplines" class="section disciplines-section">
+            <div class="container">
+                <div class="section-head-left">
+                    <h2>
+                        Развиваем киберспорт и побеждаем на главных аренах мира!
+                    </h2>
+                    <p class="section-lead">
+                        Выстраиваем системную подготовку игроков, аналитику
+                        матчей, скаутинг талантов и собственное медиа-производство
+                    </p>
+                </div>
+
+                <div class="disciplines-grid">
+                    <article class="discipline-card">
+                        <div class="discipline-badge">D2</div>
+                        <h3>Dota 2</h3>
+                        <p>
+                            Двукратный чемпион The International и победитель
+                            крупнейших мейджоров мира
+                        </p>
+                    </article>
+                    <article class="discipline-card">
+                        <div class="discipline-badge">CS2</div>
+                        <h3>Counter-Strike 2</h3>
+                        <p>
+                            Победители IEM Katowice и Perfect World Shanghai
+                            Major 2024
+                        </p>
+                    </article>
+                    <article class="discipline-card">
+                        <div class="discipline-badge">ML</div>
+                        <h3>Mobile Legends</h3>
+                        <p>
+                            Топовый мобильный ростер, выступающий на мировых
+                            чемпионатах M-серии
+                        </p>
+                    </article>
+                    <article class="discipline-card">
+                        <div class="discipline-badge">HS</div>
+                        <h3>Hearthstone</h3>
+                        <p>
+                            Сильнейшая школа карточных стратегий и участие в
+                            Master Tour
+                        </p>
+                    </article>
+                    <article class="discipline-card">
+                        <div class="discipline-badge">AC</div>
+                        <h3>Spirit Academy</h3>
+                        <p>
+                            Поиск и подготовка молодых игроков из рейтинга
+                            FACEIT и Dota 2 MMR
+                        </p>
+                    </article>
+                    <article class="discipline-card">
+                        <div class="discipline-badge">AN</div>
+                        <h3>Аналитика данных</h3>
+                        <p>
+                            Разбор демок, драфтов, экономики и тактики
+                            соперников перед играми
+                        </p>
+                    </article>
+                    <article class="discipline-card">
+                        <div class="discipline-badge">MD</div>
+                        <h3>Медиа и влоги</h3>
+                        <p>
+                            Документальные фильмы с турниров, подкасты и шоу с
+                            игроками
+                        </p>
+                    </article>
+                    <article class="discipline-card">
+                        <div class="discipline-badge">BC</div>
+                        <h3>Буткемпы</h3>
+                        <p>
+                            Собственные тренировочные базы с психологами и
+                            тренерским штабом
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="infrastructure" class="section infra-section">
+            <div class="container">
+                <h2 class="section-title-center">Инфраструктура Team Spirit</h2>
+
+                <div class="infra-grid">
+                    <article class="infra-card">
+                        <span class="infra-num">01.</span>
+                        <h3>Скаутинг и академия</h3>
+                        <p>
+                            Ежедневный мониторинг рейтинговых таблиц и отбор
+                            перспективных игроков 15–19 лет.
+                        </p>
+                    </article>
+                    <article class="infra-card">
+                        <span class="infra-num">02.</span>
+                        <h3>Тренерский штаб</h3>
+                        <p>
+                            Опытные наставники и аналитики помогают выстраивать
+                            структуру игры и мап-пул.
+                        </p>
+                    </article>
+                    <article class="infra-card">
+                        <span class="infra-num">03.</span>
+                        <h3>Спортивная психология</h3>
+                        <p>
+                            Индивидуальная и командная работа для сохранения
+                            хладнокровия на сцене арены.
+                        </p>
+                    </article>
+                    <article class="infra-card">
+                        <span class="infra-num">04.</span>
+                        <h3>Менеджмент состава</h3>
+                        <p>
+                            Полное сопровождение виз, перелётов, расписания
+                            праков и медиа-активностей.
+                        </p>
+                    </article>
+                    <article class="infra-card">
+                        <span class="infra-num">05.</span>
+                        <h3>Физическая подготовка</h3>
+                        <p>
+                            Режим сна, питание, занятия в зале и профилактика
+                            профессиональных травм кисти.
+                        </p>
+                    </article>
+                    <article class="infra-card">
+                        <span class="infra-num">06.</span>
+                        <h3>Контракты и защита</h3>
+                        <p>
+                            Прозрачные условия сотрудничества, юридическая
+                            поддержка и защита прав игроков.
+                        </p>
+                    </article>
+                    <article class="infra-card">
+                        <span class="infra-num">07.</span>
+                        <h3>Собственный продакшн</h3>
+                        <p>
+                            Съёмочная группа сопровождает составы на каждом
+                            международном LAN-турнире.
+                        </p>
+                    </article>
+                    <article class="infra-card">
+                        <span class="infra-num">08.</span>
+                        <h3>Бренд и мерч</h3>
+                        <p>
+                            Линейка игровой формы и повседневной одежды в
+                            фирменном драконьем стиле.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="expertise-section">
+            <div class="container expertise-inner">
+                <div class="expertise-visual">
+                    <img
+                        src="img/bootcamp.jpg"
+                        alt="Тренировочный буткемп Team Spirit"
+                    >
+                </div>
+                <div class="expertise-content">
+                    <h2>Системный подход к победам на тир-1 сцене</h2>
+                    <div class="expertise-grid">
+                        <div class="expertise-item">
+                            <p>
+                                Закрытые буткемпы перед каждым мейджором и
+                                чемпионатом мира с полным погружением
+                            </p>
+                        </div>
+                        <div class="expertise-item">
+                            <p>
+                                Доверие молодым талантам: путь из академии в
+                                основной состав за один сезон
+                            </p>
+                        </div>
+                        <div class="expertise-item">
+                            <p>
+                                Собственная база статистических моделей для
+                                анализа драфтов и экономик
+                            </p>
+                        </div>
+                        <div class="expertise-item">
+                            <p>
+                                Победная культура и дисциплина на каждом этапе
+                                плей-офф
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="academy" class="section academy-section">
+            <div class="container">
+                <h2 class="section-title-center">Программы и партнёрство</h2>
+
+                <div class="tariffs-grid">
+                    <article class="tariff-card">
+                        <h3>Fan Club</h3>
+                        <ul class="tariff-list">
+                            <li>Доступ к закрытым влогам с турниров</li>
+                            <li>Ранний доступ к дропам игрового мерча</li>
+                            <li>Участие в комьюнити-турнирах клуба</li>
+                            <li>Розыгрыши джерси с автографами игроков</li>
+                        </ul>
+                        <a href="#contact" class="tariff-btn">
+                            Подать заявку!
+                        </a>
+                    </article>
+
+                    <article class="tariff-card tariff-featured">
+                        <h3>Spirit Academy</h3>
+                        <ul class="tariff-list">
+                            <li>Контракт с молодёжным составом клуба</li>
+                            <li>Ежедневные тренировки с тренером</li>
+                            <li>Участие в тир-2 и тир-3 турнирах</li>
+                            <li>Работа со спортивным психологом</li>
+                            <li>Шанс попасть в основной ростер</li>
+                        </ul>
+                        <a href="#contact" class="tariff-btn tariff-btn-solid">
+                            Подать заявку!
+                        </a>
+                    </article>
+
+                    <article class="tariff-card">
+                        <h3>Pro Partner</h3>
+                        <ul class="tariff-list">
+                            <li>Логотип бренда на игровой форме составов</li>
+                            <li>Интеграции в ролики и трансляции</li>
+                            <li>Совместные шоу-матчи и спецпроекты</li>
+                            <li>Участие игроков в рекламных кампаниях</li>
+                            <li>Персональный менеджер партнёрства</li>
+                        </ul>
+                        <a href="#contact" class="tariff-btn">
+                            Подать заявку!
+                        </a>
+                    </article>
+                </div>
+
+                <div class="tariffs-custom">
+                    <p>
+                        Хотите обсудить индивидуальный формат сотрудничества
+                        или пригласить состав на шоу-матч?
+                    </p>
+                    <a href="#contact" class="custom-tariff-link">
+                        Обсудить индивидуальные условия
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section fast-tasks-section">
+            <div class="container">
+                <h2 class="section-head-title">
+                    Как работает процесс подготовки в Team Spirit
+                </h2>
+
+                <div class="fast-tasks-grid">
+                    <article class="fast-task-card">
+                        <span class="fast-task-time">от 1 дня</span>
+                        <p>Разбор заявки в академию и просмотр статистики</p>
+                    </article>
+                    <article class="fast-task-card">
+                        <span class="fast-task-time">от 2 недель</span>
+                        <p>Тестовые праки и буткемп перед крупным турниром</p>
+                    </article>
+                    <article class="fast-task-card">
+                        <span class="fast-task-time">24/7</span>
+                        <p>Поддержка команды на всех континентах мира</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="rosters" class="section team-section">
+            <div class="container">
+                <h2 class="section-title-center">Ключевые лица клуба</h2>
+
+                <div class="team-grid">
+                    <article class="team-card">
+                        <div class="player-avatar">Y</div>
+                        <h3>Илья «Yatoro» Мулярчук</h3>
+                        <p>Керри состава по Dota 2, двукратный чемпион TI</p>
+                    </article>
+                    <article class="team-card">
+                        <div class="player-avatar">C</div>
+                        <h3>Магомед «Collapse» Халилов</h3>
+                        <p>Оффлейнер состава по Dota 2, MVP плей-офф</p>
+                    </article>
+                    <article class="team-card">
+                        <div class="player-avatar">M</div>
+                        <h3>Ярослав «Miposhka» Найдёнов</h3>
+                        <p>Капитан и саппорт состава по Dota 2</p>
+                    </article>
+                    <article class="team-card">
+                        <div class="player-avatar">D</div>
+                        <h3>Данил «donk» Крышковец</h3>
+                        <p>Рифлер состава по CS2, MVP IEM Katowice и Major</p>
+                    </article>
+                    <article class="team-card">
+                        <div class="player-avatar">S</div>
+                        <h3>Дмитрий «sh1ro» Соколов</h3>
+                        <p>Снайпер состава по Counter-Strike 2</p>
+                    </article>
+                </div>
+
+                <div class="team-more">
+                    <a href="#contact" class="btn-secondary">
+                        Попасть в академию
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="victories" class="section cases-section">
+            <div class="container">
+                <h2 class="section-title-center">Главные победы</h2>
+
+                <div class="cases-grid">
+                    <article class="case-card case-light">
+                        <div class="case-thumb case-thumb-ti10"></div>
+                        <div class="case-body">
+                            <h3>
+                                The International 10: легендарная победа в
+                                Бухаресте
+                            </h3>
+                            <span class="case-date">17.10.2021</span>
+                            <p>
+                                Проход по нижней сетке и победа в гранд-финале
+                                со счётом 3:2. Призовые — $18 208 300.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="case-card case-wide case-dark">
+                        <img
+                            src="img/arena.jpg"
+                            alt="Арена чемпионата"
+                            class="case-bg-img"
+                        >
+                        <div class="case-overlay-body">
+                            <h3>
+                                The International 2023 в Сиэтле: второй Аегис
+                                чемпионов
+                            </h3>
+                            <span class="case-date">29.10.2023</span>
+                        </div>
+                    </article>
+
+                    <article class="case-card case-dark">
+                        <div class="case-bg case-bg-3"></div>
+                        <div class="case-overlay-body">
+                            <h3>
+                                IEM Katowice 2024: триумф в Spodek Arena по CS2
+                            </h3>
+                            <span class="case-date">11.02.2024</span>
+                        </div>
+                    </article>
+
+                    <article class="case-card case-dark">
+                        <div class="case-bg case-bg-4"></div>
+                        <div class="case-overlay-body">
+                            <h3>
+                                Perfect World Shanghai Major 2024: чемпионы
+                                мейджора
+                            </h3>
+                            <span class="case-date">15.12.2024</span>
+                        </div>
+                    </article>
+
+                    <article class="case-card case-light">
+                        <div class="case-thumb case-thumb-riyadh"></div>
+                        <div class="case-body">
+                            <h3>
+                                Riyadh Masters 2023: главный летний трофей по
+                                Dota 2
+                            </h3>
+                            <span class="case-date">30.07.2023</span>
+                            <p>
+                                Уверенная серия побед в плей-офф и $5 000 000
+                                призовых для команды.
+                            </p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="reviews" class="section reviews-section">
+            <div class="container">
+                <h2 class="section-title-center">Цитаты игроков и штаба</h2>
+
+                <div class="reviews-box">
+                    <div class="reviews-slider">
+                        <div class="review-slide">
+                            <span class="review-tag">Dota 2 • Капитан</span>
+                            <blockquote>
+                                «Наш главный секрет — спокойствие в самые
+                                напряжённые моменты на сцене. Мы готовимся
+                                системно, разбираем каждую карту и всегда
+                                поддерживаем друг друга до падения трона».
+                            </blockquote>
+                            <cite>Ярослав «Miposhka» Найдёнов</cite>
+                        </div>
+                        <div class="review-slide">
+                            <span class="review-tag">CS2 • Рифлер</span>
+                            <blockquote>
+                                «Когда выходишь на переполненную арену в
+                                Катовице или Шанхае, чувствуешь невероятную
+                                энергию болельщиков. Это заряжает выкладываться
+                                на сто процентов в каждом раунде».
+                            </blockquote>
+                            <cite>Данил «donk» Крышковец</cite>
+                        </div>
+                        <div class="review-slide">
+                            <span class="review-tag">Dota 2 • Керри</span>
+                            <blockquote>
+                                «Два Аегиса — это результат тысяч часов на
+                                буткемпах, доверия к тренеру и желания стать
+                                лучше после каждого поражения».
+                            </blockquote>
+                            <cite>Илья «Yatoro» Мулярчук</cite>
+                        </div>
+                        <div class="review-slide">
+                            <span class="review-tag">Dota 2 • Оффлейн</span>
+                            <blockquote>
+                                «Даже в самых сложных играх мы ищем окно для
+                                камбэка. Один удачный тимфайт на Рошане может
+                                перевернуть всю серию».
+                            </blockquote>
+                            <cite>Магомед «Collapse» Халилов</cite>
+                        </div>
+                        <div class="review-slide">
+                            <span class="review-tag">CS2 • Снайпер</span>
+                            <blockquote>
+                                «В Team Spirit выстроена идеальная атмосфера:
+                                здесь каждый знает свою роль, а менеджмент
+                                закрывает все бытовые вопросы».
+                            </blockquote>
+                            <cite>Дмитрий «sh1ro» Соколов</cite>
+                        </div>
+                        <div class="review-slide">
+                            <span class="review-tag">Spirit Academy</span>
+                            <blockquote>
+                                «Академия даёт молодым игрокам то, чего нет в
+                                обычных пабликах: командную дисциплину,
+                                расписание праков и работу с тренером».
+                            </blockquote>
+                            <cite>Тренерский штаб Spirit Academy</cite>
+                        </div>
+                        <div class="review-slide">
+                            <span class="review-tag">Аналитика</span>
+                            <blockquote>
+                                «Перед каждым крупным турниром мы готовим
+                                подробные отчёты по драфтам и привычкам всех
+                                возможных соперников по сетке».
+                            </blockquote>
+                            <cite>Аналитический отдел Team Spirit</cite>
+                        </div>
+                        <div class="review-slide">
+                            <span class="review-tag">Продакшн</span>
+                            <blockquote>
+                                «Наши влоги показывают живые эмоции за кулисами
+                                турниров — от первых буткемпов до поднятия
+                                кубка».
+                            </blockquote>
+                            <cite>Медиа-команда Team Spirit</cite>
+                        </div>
+                    </div>
+
+                    <div class="reviews-controls">
+                        <button
+                            type="button"
+                            id="review-prev"
+                            class="review-arrow"
+                            aria-label="Предыдущая цитата"
+                        >&#8249;</button>
+                        <div id="review-counter" class="review-counter">
+                            <span class="current">01</span>
+                            <span class="total"> / 08</span>
+                        </div>
+                        <button
+                            type="button"
+                            id="review-next"
+                            class="review-arrow"
+                            aria-label="Следующая цитата"
+                        >&#8250;</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="partners" class="section clients-section">
+            <div class="container">
+                <h2 class="section-title-center">Турниры и партнёры</h2>
+                <p class="clients-subtitle">
+                    Мы выступаем на крупнейших мировых сериях и сотрудничаем с
+                    ведущими технологическими брендами индустрии.
+                </p>
+            </div>
+
+            <div class="clients-slider clients-slider-1">
+                <div class="client-item">
+                    <div class="partner-box">ESL PRO TOUR</div>
+                </div>
+                <div class="client-item">
+                    <div class="partner-box">BLAST PREMIER</div>
+                </div>
+                <div class="client-item">
+                    <div class="partner-box">THE INTERNATIONAL</div>
+                </div>
+                <div class="client-item">
+                    <div class="partner-box">PGL MAJOR</div>
+                </div>
+                <div class="client-item">
+                    <div class="partner-box">RIYADH MASTERS</div>
+                </div>
+                <div class="client-item">
+                    <div class="partner-box">DREAMLEAGUE</div>
+                </div>
+                <div class="client-item">
+                    <div class="partner-box">IEM KATOWICE</div>
+                </div>
+            </div>
+
+            <div class="clients-slider clients-slider-2">
+                <div class="client-item">
+                    <div class="partner-box">SPIRIT ACADEMY</div>
+                </div>
+                <div class="client-item">
+                    <div class="partner-box">FACEIT PRO</div>
+                </div>
+                <div class="client-item">
+                    <div class="partner-box">VALVE MAJOR</div>
+                </div>
+                <div class="client-item">
+                    <div class="partner-box">DOTA PRO</div>
+                </div>
+                <div class="client-item">
+                    <div class="partner-box">ESPORTS CUP</div>
+                </div>
+                <div class="client-item">
+                    <div class="partner-box">TEAM GEAR</div>
+                </div>
+                <div class="client-item">
+                    <div class="partner-box">ARENA LIVE</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="faq" class="section faq-section">
+            <div class="container">
+                <h2 class="section-title-center">FAQ</h2>
+
+                <div class="faq-list">
+                    <div class="faq-item active">
+                        <button type="button" class="faq-question">
+                            <span>1.</span>
+                            Как подать заявку на отбор в Spirit Academy?
+                        </button>
+                        <div class="faq-answer">
+                            <p>
+                                Заполните форму обратной связи внизу страницы,
+                                укажите вашу дисциплину, возраст, ссылку на
+                                профиль FACEIT или текущий рейтинг MMR в Dota 2.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button type="button" class="faq-question">
+                            <span>2.</span>
+                            Какой минимальный рейтинг нужен для просмотра?
+                        </button>
+                        <div class="faq-answer">
+                            <p>
+                                Для CS2 — от 3000+ ELO на FACEIT, для Dota 2 —
+                                ранг Titan и высокий ранг в европейском
+                                ладдере.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button type="button" class="faq-question">
+                            <span>3.</span>
+                            Сколько длится рассмотрение заявки скаутами?
+                        </button>
+                        <div class="faq-answer">
+                            <p>
+                                Скауты просматривают новые анкеты и демки в
+                                течение 3–7 рабочих дней.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button type="button" class="faq-question">
+                            <span>4.</span>
+                            Где проходят буткемпы организации?
+                        </button>
+                        <div class="faq-answer">
+                            <p>
+                                Основные тренировочные сборы проходят на
+                                оборудованной базе в Белграде перед крупными
+                                турнирами.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button type="button" class="faq-question">
+                            <span>5.</span>
+                            Какие дисциплины сейчас представлены в клубе?
+                        </button>
+                        <div class="faq-answer">
+                            <p>
+                                Dota 2, Counter-Strike 2, Mobile Legends: Bang
+                                Bang и Hearthstone, а также молодёжные ростеры.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button type="button" class="faq-question">
+                            <span>6.</span>
+                            Можно ли предложить коммерческое партнёрство?
+                        </button>
+                        <div class="faq-answer">
+                            <p>
+                                Да, оставьте контакты в форме ниже и укажите
+                                формат интеграции — отдел маркетинга свяжется с
+                                вами.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button type="button" class="faq-question">
+                            <span>7.</span>
+                            Как попасть на работу в аналитику или продакшн?
+                        </button>
+                        <div class="faq-answer">
+                            <p>
+                                Прикрепите в комментарии ссылку на портфолио или
+                                примеры ваших аналитических разборов.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button type="button" class="faq-question">
+                            <span>8.</span>
+                            Где выходят официальные влоги с турниров?
+                        </button>
+                        <div class="faq-answer">
+                            <p>
+                                Все документальные фильмы и влоги публикуются на
+                                официальном YouTube-канале Team Spirit.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button type="button" class="faq-question">
+                            <span>9.</span>
+                            Проводит ли клуб турниры для болельщиков?
+                        </button>
+                        <div class="faq-answer">
+                            <p>
+                                Да, регулярно проходят фанатские кастомки,
+                                шоу-матчи и розыгрыши игровой периферии.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button type="button" class="faq-question">
+                            <span>10.</span>
+                            Есть ли возрастные ограничения для академии?
+                        </button>
+                        <div class="faq-answer">
+                            <p>
+                                Обычно рассматриваются игроки от 15 лет с
+                                согласием родителей для несовершеннолетних.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button type="button" class="faq-question">
+                            <span>11.</span>
+                            Как работает сохранение черновика в форме на сайте?
+                        </button>
+                        <div class="faq-answer">
+                            <p>
+                                Введённые поля автоматически сохраняются в
+                                LocalStorage браузера и очищаются после
+                                успешной отправки.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button type="button" class="faq-question">
+                            <span>12.</span>
+                            Как быстро отвечает менеджер по заявкам?
+                        </button>
+                        <div class="faq-answer">
+                            <p>
+                                Ответ по партнёрским и медиа-запросам приходит в
+                                течение 1–2 рабочих дней на указанный E-mail.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contact" class="site-footer">
+        <div class="container footer-top">
+            <div class="footer-info">
+                <h2>Связаться с Team Spirit</h2>
+                <p class="footer-lead">
+                    Хотите попасть на просмотр в Spirit Academy, предложить
+                    партнёрство или задать вопрос команде? Оставьте заявку, и
+                    наш менеджер свяжется с вами!
+                </p>
+
+                <div class="footer-contacts">
+                    <a href="tel:88002222673" class="footer-phone">
+                        8 800 222-26-73
+                    </a>
+                    <a href="mailto:info@teamspirit.gg" class="footer-email">
+                        info@teamspirit.gg
+                    </a>
+                </div>
+            </div>
+
+            <form id="contact-form" class="footer-form" novalidate>
+                <div class="footer-field">
+                    <input
+                        type="text"
+                        id="cf-name"
+                        name="fullname"
+                        placeholder="Ваше имя"
+                        aria-label="Ваше имя"
+                        required
+                    >
+                </div>
+                <div class="footer-field">
+                    <input
+                        type="tel"
+                        id="cf-phone"
+                        name="phone"
+                        placeholder="Телефон"
+                        aria-label="Телефон"
+                        required
+                    >
+                </div>
+                <div class="footer-field">
+                    <input
+                        type="email"
+                        id="cf-email"
+                        name="email"
+                        placeholder="E-mail"
+                        aria-label="E-mail"
+                        required
+                    >
+                </div>
+                <div class="footer-field">
+                    <textarea
+                        id="cf-comment"
+                        name="comment"
+                        rows="4"
+                        placeholder="Дисциплина, рейтинг или ваш вопрос"
+                        aria-label="Ваш комментарий"
+                        required
+                    ></textarea>
+                </div>
+
+                <label class="footer-consent">
+                    <input type="checkbox" id="cf-consent" name="consent" required>
+                    <span>
+                        Отправляя заявку, я даю согласие на
+                        <a href="#contact">обработку своих персональных данных</a>. *
+                    </span>
+                </label>
+
+                <div id="cf-status" class="cf-status" aria-live="polite"></div>
+
+                <button type="submit" id="cf-submit" class="btn-submit">
+                    Отправить заявку
+                </button>
+            </form>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="social-links">
+                    <a href="#top" aria-label="VK">VK</a>
+                    <a href="#top" aria-label="Telegram">TG</a>
+                    <a href="#top" aria-label="YouTube">YT</a>
+                    <a href="#top" aria-label="Twitch">TW</a>
+                </div>
+                <p>Team Spirit Esports — учебный проект, 2026.</p>
+                <p>
+                    Dota 2 и Counter-Strike 2 являются зарегистрированными
+                    товарными знаками Valve Corporation.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
