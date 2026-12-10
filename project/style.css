@@ -98,17 +98,12 @@ a {
     letter-spacing: 0.08em;
 }
 
-.brand-mark {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    width: 32px;
-    height: 32px;
-    border-radius: 4px;
-    background-color: #00c2ff;
-    color: #08090d;
-    font-size: 13px;
-    font-weight: 700;
+.brand-avatar {
+    width: 36px;
+    height: 36px;
+    border-radius: 6px;
+    object-fit: cover;
+    border: 1px solid rgba(0, 194, 255, 0.55);
 }
 
 .brand-text {
@@ -273,8 +268,12 @@ a {
 }
 
 .stat-cup {
-    width: 44px;
-    height: auto;
+    width: 48px;
+    height: 48px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid rgba(0, 194, 255, 0.45);
+    box-shadow: 0 4px 14px rgba(0, 194, 255, 0.3);
 }
 
 .stat-item p {
@@ -324,18 +323,11 @@ a {
     gap: 8px;
 }
 
-.discipline-badge {
+.discipline-icon {
     width: 56px;
     height: 56px;
-    border-radius: 10px;
-    background-color: #08090d;
-    color: #00c2ff;
-    font-size: 16px;
-    font-weight: 700;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    box-shadow: 0 8px 20px rgba(0, 194, 255, 0.18);
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 194, 255, 0.16);
 }
 
 .discipline-card h3 {
@@ -578,25 +570,60 @@ a {
 }
 
 /* Состав команды */
+.roster-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.roster-tab {
+    padding: 10px 18px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    background-color: #ffffff;
+    color: #0b0e18;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    cursor: pointer;
+    transition: background-color 0.2s ease, border-color 0.2s ease,
+        color 0.2s ease;
+}
+
+.roster-tab:hover {
+    border-color: #00c2ff;
+    color: #0284c7;
+}
+
+.roster-tab.is-active {
+    background-color: #08090d;
+    border-color: #00c2ff;
+    color: #00c2ff;
+}
+
 .team-grid {
-    display: grid;
+    display: none;
     grid-template-columns: 1fr 1fr;
     gap: 24px 16px;
 }
 
-.player-avatar {
+.team-grid.is-active {
+    display: grid;
+}
+
+.player-avatar-img {
     width: 100%;
+    height: auto;
     aspect-ratio: 1 / 1;
-    border-radius: 8px;
-    background: linear-gradient(135deg, #08090d 0%, #1e293b 100%);
-    color: #00c2ff;
-    font-size: 56px;
-    font-weight: 700;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+    border-radius: 10px;
+    object-fit: cover;
     margin-bottom: 12px;
-    border: 1px solid #334155;
+    border: 1px solid #1e293b;
+    box-shadow: 0 10px 24px rgba(8, 9, 13, 0.14);
 }
 
 .team-card h3 {
@@ -655,8 +682,10 @@ a {
     box-shadow: 0 4px 20px rgba(8, 9, 13, 0.05);
 }
 
-.case-thumb {
-    height: 175px;
+.case-thumb-img {
+    width: 100%;
+    height: 185px;
+    object-fit: cover;
 }
 
 .case-thumb-ti10 {
@@ -829,19 +858,21 @@ a {
 }
 
 .partner-box {
-    height: 94px;
-    background-color: #ffffff;
-    border: 1px solid #e2e8f0;
-    border-radius: 5px;
+    height: 88px;
+    background-color: #0b0e18;
+    border: 1px solid #1e293b;
+    border-radius: 8px;
     display: flex;
     align-items: center;
     justify-content: center;
-    font-size: 13px;
-    font-weight: 700;
-    letter-spacing: 0.06em;
-    color: #0f172a;
-    text-align: center;
-    padding: 12px;
+    padding: 8px 10px;
+    overflow: hidden;
+}
+
+.partner-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
 }
 
 /* FAQ Аккордеон */
@@ -938,6 +969,12 @@ a {
     font-weight: 600;
     text-decoration: underline;
     color: #00c2ff;
+}
+
+.footer-author {
+    margin-top: 6px;
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.72);
 }
 
 .footer-form {

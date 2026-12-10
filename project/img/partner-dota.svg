@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 68" width="180" height="68">
+  <rect width="180" height="68" rx="8" fill="#1e293b"/>
+  <rect x="1" y="1" width="178" height="66" rx="7" fill="none" stroke="#ef4444" stroke-opacity="0.35" stroke-width="1.5"/>
+  <g transform="translate(6,6)"><polygon points="22,14 25,23 34,23 27,29 29,39 22,33 15,39 17,29 10,23 19,23" fill="#ef4444"/></g>
+  <text x="54" y="31" fill="#ffffff" font-family="Montserrat, Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="1.2">DOTA 2</text>
+  <text x="54" y="48" fill="#ef4444" font-family="Montserrat, Arial, sans-serif" font-size="10" font-weight="600" letter-spacing="1.5">PRO CIRCUIT</text>
+</svg>

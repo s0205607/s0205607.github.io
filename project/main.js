@@ -10,6 +10,9 @@
     const burgerBtn = document.getElementById("burger-btn");
     const navMenu = document.getElementById("nav-menu");
     const dropdownToggles = document.querySelectorAll(".dropdown-toggle");
+    const rosterTabs = document.querySelectorAll("[data-roster-tab]");
+    const rosterPanels = document.querySelectorAll("[data-roster-panel]");
+    const rosterLinks = document.querySelectorAll("[data-roster]");
     const faqButtons = document.querySelectorAll(".faq-question");
 
     const form = document.getElementById("contact-form");
@@ -125,6 +128,33 @@
                     navMenu.classList.remove("is-open");
                     burgerBtn.setAttribute("aria-expanded", "false");
                 }
+            });
+        });
+    }
+
+    function switchRoster(key) {
+        rosterTabs.forEach(function (tab) {
+            const active = tab.getAttribute("data-roster-tab") === key;
+            tab.classList.toggle("is-active", active);
+            tab.setAttribute("aria-pressed", String(active));
+        });
+
+        rosterPanels.forEach(function (panel) {
+            const active = panel.getAttribute("data-roster-panel") === key;
+            panel.classList.toggle("is-active", active);
+        });
+    }
+
+    function initRosters() {
+        rosterTabs.forEach(function (tab) {
+            tab.addEventListener("click", function () {
+                switchRoster(tab.getAttribute("data-roster-tab"));
+            });
+        });
+
+        rosterLinks.forEach(function (link) {
+            link.addEventListener("click", function () {
+                switchRoster(link.getAttribute("data-roster"));
             });
         });
     }
@@ -331,6 +361,7 @@
 
     document.addEventListener("DOMContentLoaded", function () {
         initNavigation();
+        initRosters();
         initFaq();
         initForm();
         initSliders();

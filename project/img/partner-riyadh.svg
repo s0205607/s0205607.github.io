@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 68" width="180" height="68">
+  <rect width="180" height="68" rx="8" fill="#1e1b4b"/>
+  <rect x="1" y="1" width="178" height="66" rx="7" fill="none" stroke="#f59e0b" stroke-opacity="0.35" stroke-width="1.5"/>
+  <g transform="translate(6,6)"><path d="M14 16H30V25C30 30 26 33 22 33C18 33 14 30 14 25Z" fill="#f59e0b"/><rect x="20" y="33" width="4" height="6" fill="#f59e0b"/><rect x="16" y="39" width="12" height="3" rx="1" fill="#f59e0b"/></g>
+  <text x="54" y="31" fill="#ffffff" font-family="Montserrat, Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="1.2">RIYADH</text>
+  <text x="54" y="48" fill="#f59e0b" font-family="Montserrat, Arial, sans-serif" font-size="10" font-weight="600" letter-spacing="1.5">MASTERS</text>
+</svg>
